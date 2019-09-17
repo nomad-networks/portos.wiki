@@ -14,9 +14,9 @@ Go to the Settings applet by `Super` `settings`. Find the `Date & Time` tab unde
 
 Run the terminal by `Super` `terminal` . Type `sudo pacman -Syyu` and give your password. Answer to the questions with yes by pressing `y` .
 
-## Install the 'Hide Top Panel' Gnome extension
+## Install the 'Hide Top Bar' Gnome extension
 
-In a terminal type `sudo pacman -Syu gnome-shell-extensions` . After installation of the package go to the [Gnome shell extensions](https://extensions.gnome.org/) webpage and install the browser extension. After this find the `Hide top panel` extension and install it.
+In a terminal type `sudo pacman -Syu gnome-shell-extensions` . After installation of the package go to the [Gnome Shell Extensions](https://extensions.gnome.org/) webpage and install the browser extension. After this find the [Hide Top Bar](https://extensions.gnome.org/extension/545/hide-top-bar/) extension and install it.
 
 You can enable or disable it in `Gnome Tweaks` .
 
@@ -35,13 +35,11 @@ In `~/.zshrc` set `ZSH_THEME="candy"`.
 
 ## Gnome Terminal
 
-Hide terminal menu on startup. See the option in `Preferences/General`.
+Set color theme to *'Tango daek'* and check the *'Show bold text in bright colors'* toggle.
 
-Set color theme to *'Tango'* and check the *'Show bold text in bright colors'* toggle.
+## Install the Lesspass Firefox add-on
 
-## Install the lesspass Firefox addon
-
-Go to the [lesspass firefox addon](https://github.com/robbyrussell/oh-my-zsh) webpage and install it.
+Go to the [Lesspass Firefox add-on](https://addons.mozilla.org/en-US/firefox/addon/lesspass/) webpage and install it.
 
 ## Install uBlock Origin Firefox addon
 
@@ -49,22 +47,23 @@ Go to the [uBlock Origin firefox addon](https://addons.mozilla.org/en-US/firefox
 
 ## Night light
 
-Default color temperature of 4000K is too much for my eyes. For me it's better at 5000.
-
-With `dconf-editor` set `org.gnome.settings-daemon.plugins.color night-light-temperature 5000`.
+Default color temperature of the Night Light feature is 4000K, which is too much for my eyes. Set it to 5000K in `Settings/Display/Night Light`.
 
 ## Add international keyboard layout
 
-In `Settings/Region & Language` use the add method, but don't forget to enlarge the window, otherwise you won't see the necessary options.
+In `Settings/Region & Language` use the add method.
 
 ## Keyboard shortcuts for dock items
+
+> ***Isn't it the default???***
+
+## Make Dash to Dock to behave the PortOS way
 
 1. In extensions, enable Dash to Dock.
 1. In Dash to Dock settings, enable Intelligent autohide.
 1. In Dash to Dock settings, untick Panel mode: extend to screen edge.
 1. In Intelligent autohide settings, disable Autohide.
 1. In Intelligent autohide settings, disable Dodge windows.
-
 
 ## Workspaces
 
