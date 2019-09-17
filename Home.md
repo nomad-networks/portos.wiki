@@ -4,5 +4,5 @@
 
 ## Documents
 
-[Installation](Installation)
-[Configuration](Configuration)
+* [Installation](Installation)
+* [Configuration](Configuration)
