@@ -74,3 +74,7 @@ See option in `Tweaks/Workspaces`.
 ### Make app switcher only show windows in current workspaces
 
 With `dconf-editor` set `org.gnome.shell.app-switcher.current-workspace-only` to true.
+
+### Disable conflicting keyboard shortcuts
+
+In `dconf-editor` delete the `<Control><Alt>...` bindings from `switch-to-workspace-...`. This is unnecessary and conflicts with PortOS's design that dictates to map desktop related commands on <Super>.
